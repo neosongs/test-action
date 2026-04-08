@@ -1,1 +1,2 @@
 # test-action
+echo hello
